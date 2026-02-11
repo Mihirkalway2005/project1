@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LockIn.AI 🧠🔒
 
-## Getting Started
+The AI-powered adaptive study planner that helps you actually follow through.
 
-First, run the development server:
+## 🚀 Hackathon Quick Start
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. **Install dependencies**
+   ```bash
+   bun install
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Run the app**
+   ```bash
+   bun dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠 Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS + Framer Motion
+- **Backend**: Bun + Convex (Real-time DB)
+- **AI**: OpenAI (or Local LLM)
 
-## Learn More
+## 📦 Features
 
-To learn more about Next.js, take a look at the following resources:
+- **AI Study Plan Generator**: Input subjects, get micro-tasks.
+- **Adaptive Scheduling**: Miss a task? We automatically redistribute it.
+- **Focus Score**: Gamified productivity tracking.
+- **Demo Mode**: Works instantly with LocalStorage (no DB setup required for judging).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔮 Enabling Real-time Database (Optional)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To switch from Demo Mode to Convex DB:
+1. Run `bunx convex dev`
+2. Update `app/planner/page.tsx` to uncomment the mutation Logic.
+3. Enjoy real-time sync.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Built for the 24-hour Hackathon.*
